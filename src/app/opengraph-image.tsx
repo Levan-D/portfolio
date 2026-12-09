@@ -2,7 +2,7 @@ import { ImageResponse } from 'next/og';
 import { projectData } from '@/data/projectData';
 import { OG_COLORS, OG_SIZE, ogFonts, ogImageDataUrl } from '@/lib/og';
 
-export const alt = 'Levan Dolidze, Senior Frontend Engineer';
+export const alt = 'Levan Dolidze, Senior Full-Stack Engineer';
 export const size = OG_SIZE;
 export const contentType = 'image/png';
 
@@ -58,7 +58,7 @@ export default async function Image() {
             lineHeight: 1.15,
           }}
         >
-          Senior Frontend Engineer.
+          Senior Full-Stack Engineer.
         </div>
         <div
           style={{

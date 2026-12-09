@@ -18,7 +18,7 @@ export default function About() {
         </h1>
 
         <p className="mt-2 text-2xl font-bold textTertiary md:text-4xl lg:mt-4 lg:text-5xl xl:text-6xl">
-          I&#8217;m a Senior Frontend Engineer.
+          I&#8217;m a Senior Full-Stack Engineer.
         </p>
 
         <p className="mx-auto mt-2 max-w-[600px] font-bold textTertiary md:mx-0 lg:mt-4 lg:max-w-[700px] lg:text-xl">

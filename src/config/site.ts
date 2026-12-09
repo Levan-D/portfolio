@@ -1,12 +1,13 @@
 export const SITE_URL = 'https://levandolidze.dev';
 
-export const SITE_NAME = 'Levan Dolidze - Senior Frontend Engineer';
+export const SITE_NAME = 'Levan Dolidze - Senior Full-Stack Engineer';
 
 export const SITE_DESCRIPTION =
-  'Levan Dolidze, a senior frontend engineer. I make web apps, mostly in React, and sometimes desktop apps when the apps I use annoy me enough.';
+  'Levan Dolidze, a senior full-stack engineer. I make web apps, mostly in React, and sometimes desktop apps when the apps I use annoy me enough.';
 
 export const SITE_KEYWORDS = [
-  'Senior Frontend Engineer',
+  'Senior Full-Stack Engineer',
+  'Full-Stack Developer',
   'Frontend Developer',
   'React',
   'TypeScript',
